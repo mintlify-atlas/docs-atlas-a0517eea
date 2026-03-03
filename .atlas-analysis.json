@@ -1,0 +1,159 @@
+{
+  "projectType": "saas",
+  "projectName": "IceNav",
+  "projectDescription": "ESP32-based GPS navigator with offline OpenStreetMap support and multi-GNSS capabilities",
+  "theme": "aspen",
+  "primaryColor": "#2563EB",
+  "lightColor": "#3B82F6",
+  "darkColor": "#1E40AF",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": [
+              "introduction",
+              "features",
+              "quickstart"
+            ]
+          },
+          {
+            "group": "Hardware Setup",
+            "pages": [
+              "hardware/supported-boards",
+              "hardware/displays",
+              "hardware/sensors",
+              "hardware/wiring",
+              "hardware/custom-build"
+            ]
+          },
+          {
+            "group": "Installation",
+            "pages": [
+              "installation/prerequisites",
+              "installation/platformio",
+              "installation/configuration",
+              "installation/build-upload",
+              "installation/firmware-update"
+            ]
+          },
+          {
+            "group": "Map Configuration",
+            "pages": [
+              "maps/overview",
+              "maps/rendered-tiles",
+              "maps/vector-maps",
+              "maps/sd-card-structure",
+              "maps/mass-copy-tool"
+            ]
+          },
+          {
+            "group": "User Guide",
+            "pages": [
+              "usage/interface-overview",
+              "usage/gps-navigation",
+              "usage/waypoints-tracks",
+              "usage/compass-calibration",
+              "usage/settings"
+            ]
+          },
+          {
+            "group": "Advanced Features",
+            "pages": [
+              "advanced/cli",
+              "advanced/wifi-manager",
+              "advanced/web-file-server",
+              "advanced/power-management",
+              "advanced/gpx-files"
+            ]
+          },
+          {
+            "group": "Development",
+            "pages": [
+              "development/architecture",
+              "development/build-flags",
+              "development/custom-boards",
+              "development/contributing"
+            ]
+          },
+          {
+            "group": "Troubleshooting",
+            "pages": [
+              "troubleshooting/common-issues",
+              "troubleshooting/gps-problems",
+              "troubleshooting/display-issues",
+              "troubleshooting/faq"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Core Components",
+            "pages": [
+              "api/gps",
+              "api/maps",
+              "api/navigation",
+              "api/storage"
+            ]
+          },
+          {
+            "group": "User Interface",
+            "pages": [
+              "api/gui/screens",
+              "api/gui/widgets",
+              "api/gui/lvgl-setup"
+            ]
+          },
+          {
+            "group": "Hardware Interfaces",
+            "pages": [
+              "api/compass",
+              "api/battery",
+              "api/sensors",
+              "api/tft"
+            ]
+          },
+          {
+            "group": "Utilities",
+            "pages": [
+              "api/gpx-parser",
+              "api/settings",
+              "api/power",
+              "api/tasks"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Multi-GNSS GPS navigation with offline OpenStreetMap support",
+    "Dual map rendering: raster tiles and vector maps",
+    "LVGL-based touch GUI with multiple screens (compass, navigation, satellite info)",
+    "Support for multiple ESP32 boards (ESP32-S3, LilyGo T-Deck, Elecrow, Makerfabs)",
+    "GPX waypoint and track management with turn-by-turn navigation",
+    "Multiple sensor support (compass, IMU, BME280 environmental sensor)",
+    "WiFi CLI manager and web file server for configuration",
+    "Power saving modes and battery monitoring",
+    "Firmware OTA updates from SD card"
+  ],
+  "publicApiSurface": [
+    "Gps::init() - Initialize GPS module",
+    "Gps::getGPSData() - Retrieve current GPS data",
+    "Gps::getLat() / getLon() - Get coordinates",
+    "Maps::initMap() - Initialize map rendering system",
+    "Maps::drawMap() - Render map on display",
+    "Navigation::updateNavigation() - Update turn-by-turn navigation state",
+    "Compass::init() / getHeading() - Compass initialization and readings",
+    "Storage::initSD() / initSPIFFS() - Storage system initialization",
+    "Battery::getVoltage() / getBatteryPercent() - Battery monitoring",
+    "CLI commands: nmcli (WiFi), kset/klist (settings), scshot (screenshot), webfile (web server)",
+    "GPX Parser: parseGPX() - Parse GPX files for tracks/waypoints",
+    "Settings: loadPreferences() / savePreferences() - Configuration management"
+  ]
+}
